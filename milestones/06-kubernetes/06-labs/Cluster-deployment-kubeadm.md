@@ -7,6 +7,7 @@ Last updated: 2026-11-20
 I built a three-node Kubernetes 1.35 cluster by hand (one control plane, two workers) with kubeadm on Ubuntu Server 24.04, with no automation tooling, to understand what each component does and why it is there. The cluster is operational: three nodes `Ready`, system pods `Running`, pod networking provided by Calico.
 
 | Item           | Detail                                                                               |
+| ---------------|--------------------------------------------------------------------------------------|
 | Goal           | Master cluster bootstrap, from a bare VM to a working cluster                        |
 | Stack          | kubeadm, kubelet, containerd 2.4, Calico 3.33 (Tigera Operator), Ubuntu Server 24.04 |
 | Infrastructure | 3 VMs on VMware Workstation Pro (1 control plane, 2 workers), NAT network            |
